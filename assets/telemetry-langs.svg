@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="215" viewBox="0 0 580 215" fill="none" role="img" aria-label="alit3k/whoami Language Telemetry Card">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <linearGradient id="accentTopL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="20" y="58" width="540" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="578.5" height="213.5" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="1" y="1" width="578" height="3" rx="1.5" fill="url(#accentTopL)"/>
+
+  <!-- Header -->
+  <circle cx="22" cy="24" r="3.5" fill="#8B5CF6"/>
+  <text x="34" y="28" class="mono" fill="#00F0FF" font-size="13" font-weight="700" letter-spacing="0.8">TOP LANGUAGES // CODE RATIO</text>
+  <text x="558" y="28" text-anchor="end" class="mono" fill="#8B949E" font-size="10.5">VERIFIED BYTES</text>
+  <line x1="16" y1="40" x2="564" y2="40" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Segmented Language Bar (total width 540px: 41.5%=224, 20.0%=108, 13.6%=73, 12.1%=65, 11.9%=64, 0.9%=6) -->
+  <g clip-path="url(#barClip)">
+    <rect x="20" y="58" width="224" height="12" fill="#00F0FF"/>
+    <rect x="244" y="58" width="108" height="12" fill="#FACC15"/>
+    <rect x="352" y="58" width="73" height="12" fill="#8B5CF6"/>
+    <rect x="425" y="58" width="65" height="12" fill="#FB7185"/>
+    <rect x="490" y="58" width="64" height="12" fill="#2DD4BF"/>
+    <rect x="554" y="58" width="6" height="12" fill="#64748B"/>
+  </g>
+  <rect x="20" y="58" width="540" height="12" rx="6" stroke="#30363D" stroke-width="1"/>
+
+  <!-- 2-Column Language Breakdown Cards -->
+  <g transform="translate(20, 86)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="262" height="32" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="16" cy="16" r="4.5" fill="#00F0FF"/>
+    <text x="30" y="20" class="mono" fill="#C9D1D9" font-size="12" font-weight="600">Python</text>
+    <text x="248" y="20" text-anchor="end" class="mono" fill="#00F0FF" font-size="12" font-weight="700">41.5%</text>
+
+    <rect x="278" y="0" width="262" height="32" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="294" cy="16" r="4.5" fill="#FACC15"/>
+    <text x="308" y="20" class="mono" fill="#C9D1D9" font-size="12" font-weight="600">JavaScript</text>
+    <text x="526" y="20" text-anchor="end" class="mono" fill="#FACC15" font-size="12" font-weight="700">20.0%</text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="40" width="262" height="32" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="16" cy="56" r="4.5" fill="#8B5CF6"/>
+    <text x="30" y="60" class="mono" fill="#C9D1D9" font-size="12" font-weight="600">PowerShell</text>
+    <text x="248" y="60" text-anchor="end" class="mono" fill="#C4B5FD" font-size="12" font-weight="700">13.6%</text>
+
+    <rect x="278" y="40" width="262" height="32" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="294" cy="56" r="4.5" fill="#FB7185"/>
+    <text x="308" y="60" class="mono" fill="#C9D1D9" font-size="12" font-weight="600">HTML</text>
+    <text x="526" y="60" text-anchor="end" class="mono" fill="#FB7185" font-size="12" font-weight="700">12.1%</text>
+
+    <!-- Row 3 -->
+    <rect x="0" y="80" width="262" height="32" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="16" cy="96" r="4.5" fill="#2DD4BF"/>
+    <text x="30" y="100" class="mono" fill="#C9D1D9" font-size="12" font-weight="600">CSS</text>
+    <text x="248" y="100" text-anchor="end" class="mono" fill="#2DD4BF" font-size="12" font-weight="700">11.9%</text>
+
+    <rect x="278" y="80" width="262" height="32" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="294" cy="96" r="4.5" fill="#64748B"/>
+    <text x="308" y="100" class="mono" fill="#C9D1D9" font-size="12" font-weight="600">Batch / Shell</text>
+    <text x="526" y="100" text-anchor="end" class="mono" fill="#94A3B8" font-size="12" font-weight="700">0.9%</text>
+  </g>
+</svg>

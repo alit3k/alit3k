@@ -44,9 +44,9 @@ I operate at the intersection of **intent-driven engineering**, **human-AI orche
         <td align="left" valign="top">Engineer real-time hardware monitoring pipelines, USB/serial protocol utilities, reversible Windows optimization scripts, and localhost-bound (<code>127.0.0.1</code>) control dashboards with zero unnecessary runtime dependencies.</td>
       </tr>
       <tr>
-        <td align="left" valign="top"><strong>Credentials &amp; Background</strong><br /><sub><code>Customizable CV Slot</code></sub></td>
-        <td align="left" valign="top"><code>ONGOING</code><br /><sub>Optional Row</sub></td>
-        <td align="left" valign="top">Add formal education, industry certifications, consulting engagements, or leadership roles here as needed.</td>
+        <td align="left" valign="top"><strong>Engineering Standards</strong><br /><sub><code>Security, Speed &amp; Craft</code></sub></td>
+        <td align="left" valign="top"><code>CORE</code><br /><sub>Always On</sub></td>
+        <td align="left" valign="top">Enforce zero-leak secret hygiene, deterministic verification, clean MIT-licensed delivery, and accessible visual polish across every build.<!-- Swap this row with formal education or certifications anytime. --></td>
       </tr>
     </tbody>
   </table>
@@ -65,8 +65,8 @@ I operate at the intersection of **intent-driven engineering**, **human-AI orche
       <td align="left">
         <img src="https://img.shields.io/badge/AI-Vibe_Coding-161B22?style=for-the-badge&labelColor=0D1117&logo=googlegemini&logoColor=00F0FF" alt="Vibe Coding" />
         <img src="https://img.shields.io/badge/FLOW-Agent_Orchestration-161B22?style=for-the-badge&labelColor=0D1117&logo=anthropic&logoColor=8B5CF6" alt="Agent Orchestration" />
-        <img src="https://img.shields.io/badge/SPEC-Context_Engineering-161B22?style=for-the-badge&labelColor=0D1117&color=161B22" alt="Context Engineering" />
-        <img src="https://img.shields.io/badge/SHIP-Prompt_to_Prod-161B22?style=for-the-badge&labelColor=0D1117&color=161B22" alt="Prompt to Production" />
+        <img src="https://img.shields.io/badge/SPEC-Context_Engineering-161B22?style=for-the-badge&labelColor=0D1117" alt="Context Engineering" />
+        <img src="https://img.shields.io/badge/SHIP-Prompt_to_Prod-161B22?style=for-the-badge&labelColor=0D1117" alt="Prompt to Production" />
       </td>
     </tr>
     <tr>
@@ -103,10 +103,10 @@ I operate at the intersection of **intent-driven engineering**, **human-AI orche
   <table>
     <tr>
       <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=alit3k&show_icons=true&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=C9D1D9&border_color=30363D&hide_border=false&count_private=true" alt="alit3k GitHub Telemetry" width="100%" />
+        <img src="./assets/telemetry-stats.svg" alt="alit3k System Telemetry" width="100%" />
       </td>
       <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alit3k&layout=compact&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=C9D1D9&border_color=30363D&hide_border=false" alt="alit3k Top Languages" width="100%" />
+        <img src="./assets/telemetry-langs.svg" alt="alit3k Top Languages" width="100%" />
       </td>
     </tr>
   </table>
@@ -130,13 +130,16 @@ I operate at the intersection of **intent-driven engineering**, **human-AI orche
   <a href="https://github.com/alit3k">
     <img src="https://img.shields.io/badge/GITHUB-alit3k%2Fwhoami-161B22?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117" alt="GitHub alit3k" />
   </a>
-  <a href="mailto:hello@example.com">
-    <img src="https://img.shields.io/badge/EMAIL-DIRECT_CONTACT-161B22?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=0D1117" alt="Email Placeholder" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_BUILD-161B22?style=for-the-badge&labelColor=0D1117" alt="Status Open to Build" />
+  <!-- Uncomment and insert your direct contact links when ready:
+  <a href="mailto:you@domain.com">
+    <img src="https://img.shields.io/badge/EMAIL-DIRECT_CONTACT-161B22?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=0D1117" alt="Email" />
   </a>
   <a href="https://linkedin.com/in/your-handle">
-    <img src="https://img.shields.io/badge/LINKEDIN-EXECUTIVE_PROFILE-161B22?style=for-the-badge&labelColor=0D1117" alt="LinkedIn Placeholder" />
+    <img src="https://img.shields.io/badge/LINKEDIN-EXECUTIVE_PROFILE-161B22?style=for-the-badge&labelColor=0D1117" alt="LinkedIn" />
   </a>
   <a href="https://x.com/your-handle">
-    <img src="https://img.shields.io/badge/X-TRANSMISSIONS-161B22?style=for-the-badge&logo=x&logoColor=00F0FF&labelColor=0D1117" alt="X Placeholder" />
+    <img src="https://img.shields.io/badge/X-TRANSMISSIONS-161B22?style=for-the-badge&logo=x&logoColor=00F0FF&labelColor=0D1117" alt="X" />
   </a>
+  -->
 </div>

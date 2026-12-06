@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="215" viewBox="0 0 580 215" fill="none" role="img" aria-label="alit3k/whoami Operator Telemetry Card">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes ringPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.65; }
+      }
+      .glow-ring { animation: ringPulse 3s ease-in-out infinite; }
+    </style>
+    <linearGradient id="accentTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="578.5" height="213.5" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="1" y="1" width="578" height="3" rx="1.5" fill="url(#accentTop)"/>
+
+  <!-- Header -->
+  <circle cx="22" cy="24" r="3.5" fill="#00F0FF" filter="url(#softGlow)"/>
+  <text x="34" y="28" class="mono" fill="#00F0FF" font-size="13" font-weight="700" letter-spacing="0.8">SYSTEM TELEMETRY // alit3k</text>
+  <text x="558" y="28" text-anchor="end" class="mono" fill="#8B949E" font-size="10.5">LOCAL_SYNC: OK</text>
+  <line x1="16" y1="40" x2="564" y2="40" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Left Metrics Rows -->
+  <g transform="translate(20, 54)">
+    <rect x="0" y="0" width="356" height="30" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="19" class="mono" fill="#8B949E" font-size="11.5">ENGINEERING MODE</text>
+    <text x="342" y="19" text-anchor="end" class="mono" fill="#00F0FF" font-size="11.5" font-weight="700">AI-NATIVE / VIBE</text>
+
+    <rect x="0" y="38" width="356" height="30" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="57" class="mono" fill="#8B949E" font-size="11.5">PUBLIC CODEBASE VOLUME</text>
+    <text x="342" y="57" text-anchor="end" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="700">334 KB SHIPPED</text>
+
+    <rect x="0" y="76" width="356" height="30" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="95" class="mono" fill="#8B949E" font-size="11.5">SECURITY &amp; SECRET AUDIT</text>
+    <text x="342" y="95" text-anchor="end" class="mono" fill="#2DD4BF" font-size="11.5" font-weight="700">0 LEAKS · CLEAN</text>
+
+    <rect x="0" y="114" width="356" height="30" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="133" class="mono" fill="#8B949E" font-size="11.5">ARCHITECTURE STANDARD</text>
+    <text x="342" y="133" text-anchor="end" class="mono" fill="#8B5CF6" font-size="11.5" font-weight="700">LOCAL · MIT OSS</text>
+  </g>
+
+  <!-- Right Velocity Gauge -->
+  <g transform="translate(476, 126)">
+    <circle cx="0" cy="0" r="54" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#21262D" stroke-width="6"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="url(#ringGrad)" stroke-width="6"
+            stroke-linecap="round" stroke-dasharray="242 276" transform="rotate(-90)"
+            class="glow-ring" filter="url(#softGlow)"/>
+    <text x="0" y="-4" text-anchor="middle" class="mono" fill="#F0F6FC" font-size="24" font-weight="800">A+</text>
+    <text x="0" y="15" text-anchor="middle" class="mono" fill="#00F0FF" font-size="9.5" font-weight="700" letter-spacing="0.8">VELOCITY</text>
+    <text x="0" y="29" text-anchor="middle" class="mono" fill="#8B949E" font-size="8.5">0 -&gt; PROD</text>
+  </g>
+</svg>
