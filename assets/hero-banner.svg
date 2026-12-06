@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Ali (@alit3k) Cyber-HUD Developer Dashboard">
+  <defs>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      @keyframes scanSweep {
+        0% { transform: translateY(-48px); opacity: 0; }
+        12% { opacity: 0.85; }
+        88% { opacity: 0.85; }
+        100% { transform: translateY(320px); opacity: 0; }
+      }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes bracketGlow {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.5; }
+      }
+      @keyframes waveFlow {
+        0% { stroke-dashoffset: 320; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes nfcArc1 {
+        0%, 100% { opacity: 0.25; }
+        30% { opacity: 1; }
+      }
+      @keyframes nfcArc2 {
+        0%, 100% { opacity: 0.2; }
+        55% { opacity: 0.95; }
+      }
+      @keyframes nfcArc3 {
+        0%, 100% { opacity: 0.15; }
+        80% { opacity: 0.85; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .scanline { animation: scanSweep 5.5s linear infinite; }
+      .pulse-dot { animation: statusPulse 2s ease-in-out infinite; }
+      .hud-bracket { animation: bracketGlow 3.6s ease-in-out infinite; }
+      .wave-path { stroke-dasharray: 320; animation: waveFlow 3.4s linear infinite; }
+      .nfc-1 { animation: nfcArc1 2.4s ease-in-out infinite; }
+      .nfc-2 { animation: nfcArc2 2.4s ease-in-out infinite; }
+      .nfc-3 { animation: nfcArc3 2.4s ease-in-out infinite; }
+      .cursor { animation: cursorBlink 1.1s step-end infinite; }
+    </style>
+
+    <linearGradient id="canvasGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <linearGradient id="neonBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#00F0FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(22) scale(420 200)">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 265) rotate(-18) scale(390 190)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00F0FF" stroke-opacity="0.055" stroke-width="1"/>
+      <path d="M 38 0 L 40 0 L 40 2 M 0 38 L 0 40 L 2 40" fill="none" stroke="#8B5CF6" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="hudClip">
+      <rect x="1" y="1" width="1198" height="318" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hudClip)">
+    <!-- Seamless GitHub Dark Canvas & Grid -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#canvasGrad)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#cyberGrid)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#cyanGlow)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#violetGlow)"/>
+
+    <!-- Animated Scanning Beam -->
+    <g class="scanline">
+      <rect x="0" y="0" width="1200" height="44" fill="url(#scanGrad)"/>
+      <line x1="0" y1="44" x2="1200" y2="44" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.8"/>
+    </g>
+
+    <!-- Top & Bottom Micro Accent Rails -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#neonBar)" opacity="0.9"/>
+    <rect x="0" y="317.5" width="1200" height="2.5" fill="url(#neonBar)" opacity="0.45"/>
+
+    <!-- Glowing Corner HUD Brackets -->
+    <g class="hud-bracket" filter="url(#glowSoft)" stroke-width="2.5" stroke-linecap="square">
+      <!-- Top Left -->
+      <path d="M 16 44 L 16 16 L 44 16" stroke="#00F0FF"/>
+      <!-- Top Right -->
+      <path d="M 1156 16 L 1184 16 L 1184 44" stroke="#8B5CF6"/>
+      <!-- Bottom Left -->
+      <path d="M 16 276 L 16 304 L 44 304" stroke="#8B5CF6"/>
+      <!-- Bottom Right -->
+      <path d="M 1156 304 L 1184 304 L 1184 276" stroke="#00F0FF"/>
+    </g>
+
+    <!-- Top HUD Status Bar -->
+    <g transform="translate(46, 26)">
+      <rect x="0" y="0" width="1108" height="34" rx="8" fill="#161B22" fill-opacity="0.86" stroke="#30363D" stroke-width="1"/>
+      <circle cx="20" cy="17" r="4.5" fill="none" stroke="#00F0FF" stroke-width="1.5">
+        <animate attributeName="r" values="4.5;12" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="20" cy="17" r="4.5" fill="#00F0FF" class="pulse-dot" filter="url(#glowCyan)"/>
+      <text x="36" y="21" class="mono" fill="#00F0FF" font-size="12" font-weight="700" letter-spacing="1.2">STATUS: ONLINE // SYSTEM READY</text>
+
+      <line x1="330" y1="8" x2="330" y2="26" stroke="#30363D" stroke-width="1"/>
+      <text x="348" y="21" class="mono" fill="#8B949E" font-size="11.5" letter-spacing="0.8">NODE: ALIT3K-WIN64</text>
+
+      <text x="1090" y="21" text-anchor="end" class="mono" fill="#8B5CF6" font-size="11.5" font-weight="600" letter-spacing="0.9">SEC: CLEAN · 0 LEAKS · 127.0.0.1</text>
+    </g>
+
+    <!-- Left Main Identity Block -->
+    <g transform="translate(48, 92)">
+      <text x="0" y="16" class="mono" fill="#8B5CF6" font-size="13" font-weight="600" letter-spacing="1">&gt; init_profile --user=alit3k --mode=hud</text>
+
+      <text x="0" y="76" class="mono" fill="#F0F6FC" font-size="54" font-weight="800" letter-spacing="2" filter="url(#glowSoft)">ALI</text>
+      <rect x="128" y="42" width="128" height="32" rx="6" fill="#161B22" stroke="#8B5CF6" stroke-width="1.2"/>
+      <text x="192" y="63" text-anchor="middle" class="mono" fill="#C4B5FD" font-size="15" font-weight="700">@alit3k</text>
+      <rect x="266" y="46" width="10" height="24" fill="#00F0FF" class="cursor"/>
+
+      <text x="0" y="116" class="mono" fill="#00F0FF" font-size="16" font-weight="700" letter-spacing="0.6">WINDOWS SYSTEMS · HARDWARE TELEMETRY · NFC ENGINEER</text>
+      <text x="0" y="144" class="mono" fill="#8B949E" font-size="13.5">Offline-first local utilities // Zero-bloat sensors // Reversible open source</text>
+
+      <!-- Bottom HUD Tag Pills -->
+      <g transform="translate(0, 166)">
+        <rect x="0" y="0" width="136" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+        <circle cx="14" cy="14" r="3" fill="#00F0FF"/>
+        <text x="26" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">PN532 / NFC</text>
+
+        <rect x="148" y="0" width="154" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+        <circle cx="162" cy="14" r="3" fill="#8B5CF6"/>
+        <text x="174" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">WIN TELEMETRY</text>
+
+        <rect x="314" y="0" width="150" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+        <circle cx="328" cy="14" r="3" fill="#00F0FF"/>
+        <text x="340" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">PYTHON / NODE</text>
+
+        <rect x="476" y="0" width="138" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+        <circle cx="490" cy="14" r="3" fill="#8B5CF6"/>
+        <text x="502" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">POWERSHELL</text>
+      </g>
+    </g>
+
+    <!-- Right Cyber-HUD Telemetry Card -->
+    <g transform="translate(808, 82)">
+      <rect x="0" y="0" width="346" height="206" rx="10" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1.2"/>
+      <rect x="0" y="0" width="346" height="3" rx="1.5" fill="url(#neonBar)"/>
+
+      <!-- Card Header -->
+      <text x="16" y="24" class="mono" fill="#00F0FF" font-size="11.5" font-weight="700" letter-spacing="1">CORE_TELEMETRY.SYS</text>
+      <text x="330" y="24" text-anchor="end" class="mono" fill="#8B949E" font-size="10.5">SYNC: AUTO</text>
+      <line x1="1" y1="34" x2="345" y2="34" stroke="#30363D" stroke-width="1"/>
+
+      <!-- Oscilloscope / Sensor Pulse Box -->
+      <rect x="16" y="46" width="314" height="76" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+      <line x1="17" y1="84" x2="329" y2="84" stroke="#30363D" stroke-width="1" stroke-dasharray="3 4"/>
+
+      <!-- Animated Telemetry Waveform -->
+      <path d="M 28 84 L 74 84 L 88 60 L 104 106 L 122 54 L 140 96 L 154 84 L 204 84 L 214 68 L 224 94 L 234 84 L 254 84"
+            fill="none" stroke="url(#neonBar)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+            class="wave-path" filter="url(#glowSoft)"/>
+
+      <!-- Animated NFC Signal Module -->
+      <g transform="translate(278, 84)">
+        <circle cx="0" cy="0" r="4.5" fill="#00F0FF" filter="url(#glowCyan)"/>
+        <path d="M 10 -10 A 14 14 0 0 1 10 10" fill="none" stroke="#00F0FF" stroke-width="2.2" stroke-linecap="round" class="nfc-1"/>
+        <path d="M 18 -18 A 25 25 0 0 1 18 18" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" class="nfc-2"/>
+        <path d="M 26 -26 A 36 36 0 0 1 26 26" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-linecap="round" class="nfc-3"/>
+      </g>
+
+      <!-- Mini Telemetry Grid -->
+      <g transform="translate(16, 134)">
+        <rect x="0" y="0" width="152" height="26" rx="5" fill="#0D1117" stroke="#30363D"/>
+        <text x="10" y="17" class="mono" fill="#8B949E" font-size="10.5">BIND</text>
+        <text x="142" y="17" text-anchor="end" class="mono" fill="#00F0FF" font-size="11" font-weight="700">127.0.0.1</text>
+
+        <rect x="162" y="0" width="152" height="26" rx="5" fill="#0D1117" stroke="#30363D"/>
+        <text x="172" y="17" class="mono" fill="#8B949E" font-size="10.5">FREQ</text>
+        <text x="304" y="17" text-anchor="end" class="mono" fill="#8B5CF6" font-size="11" font-weight="700">13.56 MHz</text>
+
+        <rect x="0" y="34" width="152" height="26" rx="5" fill="#0D1117" stroke="#30363D"/>
+        <text x="10" y="51" class="mono" fill="#8B949E" font-size="10.5">MISSIONS</text>
+        <text x="142" y="51" text-anchor="end" class="mono" fill="#C9D1D9" font-size="11" font-weight="700">03 PUBLIC</text>
+
+        <rect x="162" y="34" width="152" height="26" rx="5" fill="#0D1117" stroke="#30363D"/>
+        <text x="172" y="51" class="mono" fill="#8B949E" font-size="10.5">LICENSE</text>
+        <text x="304" y="51" text-anchor="end" class="mono" fill="#00F0FF" font-size="11" font-weight="700">MIT OSS</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1198" height="318" rx="14" stroke="#30363D" stroke-width="1.2"/>
+</svg>
