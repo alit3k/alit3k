@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Ali (@alit3k) Cyber-HUD Developer Dashboard">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="alit3k/whoami - AI-Native Systems and Vibe Coding Architect Digital CV">
   <defs>
     <style>
       .mono {
@@ -139,43 +139,43 @@
         <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
       </circle>
       <circle cx="20" cy="17" r="4.5" fill="#00F0FF" class="pulse-dot" filter="url(#glowCyan)"/>
-      <text x="36" y="21" class="mono" fill="#00F0FF" font-size="12" font-weight="700" letter-spacing="1.2">STATUS: ONLINE // SYSTEM READY</text>
+      <text x="36" y="21" class="mono" fill="#00F0FF" font-size="12" font-weight="700" letter-spacing="1.2">STATUS: ONLINE // DIGITAL_CV_v2.6</text>
 
-      <line x1="330" y1="8" x2="330" y2="26" stroke="#30363D" stroke-width="1"/>
-      <text x="348" y="21" class="mono" fill="#8B949E" font-size="11.5" letter-spacing="0.8">NODE: ALIT3K-WIN64</text>
+      <line x1="342" y1="8" x2="342" y2="26" stroke="#30363D" stroke-width="1"/>
+      <text x="360" y="21" class="mono" fill="#8B949E" font-size="11.5" letter-spacing="0.8">TARGET: alit3k/whoami</text>
 
-      <text x="1090" y="21" text-anchor="end" class="mono" fill="#8B5CF6" font-size="11.5" font-weight="600" letter-spacing="0.9">SEC: CLEAN · 0 LEAKS · 127.0.0.1</text>
+      <text x="1090" y="21" text-anchor="end" class="mono" fill="#8B5CF6" font-size="11.5" font-weight="600" letter-spacing="0.9">MODE: VIBE_CODING · AI_NATIVE</text>
     </g>
 
     <!-- Left Main Identity Block -->
     <g transform="translate(48, 92)">
-      <text x="0" y="16" class="mono" fill="#8B5CF6" font-size="13" font-weight="600" letter-spacing="1">&gt; init_profile --user=alit3k --mode=hud</text>
+      <text x="0" y="16" class="mono" fill="#8B5CF6" font-size="13" font-weight="600" letter-spacing="1">&gt; alit3k/whoami --mode=digital-cv --vibe=active</text>
 
-      <text x="0" y="76" class="mono" fill="#F0F6FC" font-size="54" font-weight="800" letter-spacing="2" filter="url(#glowSoft)">ALI</text>
-      <rect x="128" y="42" width="128" height="32" rx="6" fill="#161B22" stroke="#8B5CF6" stroke-width="1.2"/>
-      <text x="192" y="63" text-anchor="middle" class="mono" fill="#C4B5FD" font-size="15" font-weight="700">@alit3k</text>
-      <rect x="266" y="46" width="10" height="24" fill="#00F0FF" class="cursor"/>
+      <text x="0" y="76" class="mono" fill="#F0F6FC" font-size="52" font-weight="800" letter-spacing="1.5" filter="url(#glowSoft)">ALI</text>
+      <rect x="122" y="42" width="186" height="32" rx="6" fill="#161B22" stroke="#8B5CF6" stroke-width="1.2"/>
+      <text x="215" y="63" text-anchor="middle" class="mono" fill="#C4B5FD" font-size="14.5" font-weight="700">alit3k/whoami</text>
+      <rect x="318" y="46" width="10" height="24" fill="#00F0FF" class="cursor"/>
 
-      <text x="0" y="116" class="mono" fill="#00F0FF" font-size="16" font-weight="700" letter-spacing="0.6">WINDOWS SYSTEMS · HARDWARE TELEMETRY · NFC ENGINEER</text>
-      <text x="0" y="144" class="mono" fill="#8B949E" font-size="13.5">Offline-first local utilities // Zero-bloat sensors // Reversible open source</text>
+      <text x="0" y="116" class="mono" fill="#00F0FF" font-size="16" font-weight="700" letter-spacing="0.6">AI-NATIVE SYSTEMS &amp; VIBE CODING ARCHITECT</text>
+      <text x="0" y="144" class="mono" fill="#8B949E" font-size="13.5">Intent-driven engineering // Human-AI orchestration // Hardware-to-UI shipping</text>
 
       <!-- Bottom HUD Tag Pills -->
       <g transform="translate(0, 166)">
         <rect x="0" y="0" width="136" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
         <circle cx="14" cy="14" r="3" fill="#00F0FF"/>
-        <text x="26" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">PN532 / NFC</text>
+        <text x="26" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">VIBE CODING</text>
 
-        <rect x="148" y="0" width="154" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+        <rect x="148" y="0" width="168" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
         <circle cx="162" cy="14" r="3" fill="#8B5CF6"/>
-        <text x="174" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">WIN TELEMETRY</text>
+        <text x="174" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">AI ORCHESTRATION</text>
 
-        <rect x="314" y="0" width="150" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
-        <circle cx="328" cy="14" r="3" fill="#00F0FF"/>
-        <text x="340" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">PYTHON / NODE</text>
+        <rect x="328" y="0" width="144" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+        <circle cx="342" cy="14" r="3" fill="#00F0FF"/>
+        <text x="354" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">SYSTEMS &amp; HW</text>
 
-        <rect x="476" y="0" width="138" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
-        <circle cx="490" cy="14" r="3" fill="#8B5CF6"/>
-        <text x="502" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">POWERSHELL</text>
+        <rect x="484" y="0" width="154" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+        <circle cx="498" cy="14" r="3" fill="#8B5CF6"/>
+        <text x="510" y="18" class="mono" fill="#C9D1D9" font-size="11.5" font-weight="600">PROMPT-TO-PROD</text>
       </g>
     </g>
 
@@ -185,20 +185,20 @@
       <rect x="0" y="0" width="346" height="3" rx="1.5" fill="url(#neonBar)"/>
 
       <!-- Card Header -->
-      <text x="16" y="24" class="mono" fill="#00F0FF" font-size="11.5" font-weight="700" letter-spacing="1">CORE_TELEMETRY.SYS</text>
-      <text x="330" y="24" text-anchor="end" class="mono" fill="#8B949E" font-size="10.5">SYNC: AUTO</text>
+      <text x="16" y="24" class="mono" fill="#00F0FF" font-size="11.5" font-weight="700" letter-spacing="1">OPERATOR_PROFILE.SYS</text>
+      <text x="330" y="24" text-anchor="end" class="mono" fill="#8B949E" font-size="10.5">CV: LIVE</text>
       <line x1="1" y1="34" x2="345" y2="34" stroke="#30363D" stroke-width="1"/>
 
-      <!-- Oscilloscope / Sensor Pulse Box -->
+      <!-- Oscilloscope / Signal Box -->
       <rect x="16" y="46" width="314" height="76" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
       <line x1="17" y1="84" x2="329" y2="84" stroke="#30363D" stroke-width="1" stroke-dasharray="3 4"/>
 
-      <!-- Animated Telemetry Waveform -->
+      <!-- Animated Velocity Waveform -->
       <path d="M 28 84 L 74 84 L 88 60 L 104 106 L 122 54 L 140 96 L 154 84 L 204 84 L 214 68 L 224 94 L 234 84 L 254 84"
             fill="none" stroke="url(#neonBar)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
             class="wave-path" filter="url(#glowSoft)"/>
 
-      <!-- Animated NFC Signal Module -->
+      <!-- Animated Neural / Hardware Signal Module -->
       <g transform="translate(278, 84)">
         <circle cx="0" cy="0" r="4.5" fill="#00F0FF" filter="url(#glowCyan)"/>
         <path d="M 10 -10 A 14 14 0 0 1 10 10" fill="none" stroke="#00F0FF" stroke-width="2.2" stroke-linecap="round" class="nfc-1"/>
@@ -206,23 +206,23 @@
         <path d="M 26 -26 A 36 36 0 0 1 26 26" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-linecap="round" class="nfc-3"/>
       </g>
 
-      <!-- Mini Telemetry Grid -->
+      <!-- Mini Operator Grid -->
       <g transform="translate(16, 134)">
         <rect x="0" y="0" width="152" height="26" rx="5" fill="#0D1117" stroke="#30363D"/>
-        <text x="10" y="17" class="mono" fill="#8B949E" font-size="10.5">BIND</text>
-        <text x="142" y="17" text-anchor="end" class="mono" fill="#00F0FF" font-size="11" font-weight="700">127.0.0.1</text>
+        <text x="10" y="17" class="mono" fill="#8B949E" font-size="10.5">FLOW</text>
+        <text x="142" y="17" text-anchor="end" class="mono" fill="#00F0FF" font-size="11" font-weight="700">AI-NATIVE</text>
 
         <rect x="162" y="0" width="152" height="26" rx="5" fill="#0D1117" stroke="#30363D"/>
-        <text x="172" y="17" class="mono" fill="#8B949E" font-size="10.5">FREQ</text>
-        <text x="304" y="17" text-anchor="end" class="mono" fill="#8B5CF6" font-size="11" font-weight="700">13.56 MHz</text>
+        <text x="172" y="17" class="mono" fill="#8B949E" font-size="10.5">RANGE</text>
+        <text x="304" y="17" text-anchor="end" class="mono" fill="#8B5CF6" font-size="11" font-weight="700">HW -&gt; UI</text>
 
         <rect x="0" y="34" width="152" height="26" rx="5" fill="#0D1117" stroke="#30363D"/>
-        <text x="10" y="51" class="mono" fill="#8B949E" font-size="10.5">MISSIONS</text>
-        <text x="142" y="51" text-anchor="end" class="mono" fill="#C9D1D9" font-size="11" font-weight="700">03 PUBLIC</text>
+        <text x="10" y="51" class="mono" fill="#8B949E" font-size="10.5">SPEED</text>
+        <text x="142" y="51" text-anchor="end" class="mono" fill="#C9D1D9" font-size="11" font-weight="700">0 -&gt; PROD</text>
 
         <rect x="162" y="34" width="152" height="26" rx="5" fill="#0D1117" stroke="#30363D"/>
-        <text x="172" y="51" class="mono" fill="#8B949E" font-size="10.5">LICENSE</text>
-        <text x="304" y="51" text-anchor="end" class="mono" fill="#00F0FF" font-size="11" font-weight="700">MIT OSS</text>
+        <text x="172" y="51" class="mono" fill="#8B949E" font-size="10.5">STACK</text>
+        <text x="304" y="51" text-anchor="end" class="mono" fill="#00F0FF" font-size="11" font-weight="700">LOCAL + AI</text>
       </g>
     </g>
   </g>
